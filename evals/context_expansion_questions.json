@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "labeled_on": "2026-11-28",
+  "frozen_before_ranking": true,
+  "scope": "Fresh manually labeled source-grounded development questions. Written and frozen before examining their rankings, but informed by prior project work; not an independent test set.",
+  "source_manifest": "data/sources.json",
+  "source_snapshot_sha256": {
+    "ontario-general-regulations": "49a93ce55dece861dd9c4ca47c3cfa8972bb287bfb45f3caf17a403fef70fc09",
+    "ontario-zone-17": "4106891daaf97eb06e4df66d5f4a18a9e59e925fa03b353b67140767453ba087",
+    "ontario-learn-to-fish": "728add8d923138ad5e16e573123d58e6c465bc4eccc4d107fcf0fc8207546d97"
+  },
+  "annotation_notes": [
+    "Use the answerability definitions and section-level metrics from the original benchmark.",
+    "All listed source/section pairs are required; the partial question is scored only for its supported general guidance.",
+    "Facts are manually checked paraphrases of the local snapshots, not generated answers or current legal advice.",
+    "No question IDs, labels, or expected facts may be inputs to relationship construction or expansion selection."
+  ],
+  "questions": [
+    {
+      "id": "context-fresh-01",
+      "category": "location_exception",
+      "question": "In the downloaded 2026 summary, what walleye season applies to the described Crowe Lake and Crowe River waters, and which zone-wide catch and size limits still apply?",
+      "answerability": "supported",
+      "requires_multiple_sections": true,
+      "relevant_sources": [
+        {
+          "source_id": "ontario-zone-17",
+          "section_headings": [
+            "Species exceptions > Walleye",
+            "Zone-wide seasons and limits > Walleye and sauger combined"
+          ]
+        }
+      ],
+      "expected_supporting_facts": [
+        "The Crowe exception opens walleye from January 1 through March 1 and from the second Saturday in May through December 31.",
+        "It covers Crowe Lake in Marmora Township and the described Crowe River waters in Marmora and Rawdon Townships.",
+        "Zone-wide limits apply: S 4 and C 1 for walleye and sauger combined, with fish between 35 and 50 centimetres."
+      ],
+      "missing_evidence": []
+    },
+    {
+      "id": "context-fresh-02",
+      "category": "sanctuary",
+      "question": "According to the snapshots, can I catch and release any fish year-round in the Ganaraska River stretch from Highway 401 downstream to the south side of Jocelyn Street Bridge?",
+      "answerability": "supported",
+      "requires_multiple_sections": true,
+      "relevant_sources": [
+        {
+          "source_id": "ontario-zone-17",
+          "section_headings": [
+            "Fish sanctuaries > No fishing - closed all year"
+          ]
+        },
+        {
+          "source_id": "ontario-general-regulations",
+          "section_headings": [
+            "Glossary of terms > Fish sanctuaries"
+          ]
+        }
+      ],
+      "expected_supporting_facts": [
+        "The described Ganaraska River stretch in Port Hope is listed as a sanctuary closed to fishing all year.",
+        "The glossary prohibits fishing of any kind in a sanctuary during its closure; an intention to release does not remove that restriction."
+      ],
+      "missing_evidence": []
+    },
+    {
+      "id": "context-fresh-03",
+      "category": "measurement",
+      "question": "How does the general regulations glossary define total fish length for size limits?",
+      "answerability": "supported",
+      "requires_multiple_sections": false,
+      "relevant_sources": [
+        {
+          "source_id": "ontario-general-regulations",
+          "section_headings": [
+            "Glossary of terms > Size limits"
+          ]
+        }
+      ],
+      "expected_supporting_facts": [
+        "Measure from the tip of the mouth with the jaws closed to the tip of the tail.",
+        "Compress the tail-fin lobes to obtain the maximum possible length."
+      ],
+      "missing_evidence": []
+    },
+    {
+      "id": "context-fresh-04",
+      "category": "carp_and_bait",
+      "question": "Under the downloaded summary, what conditions allow up to three lines for common carp in zones 12 to 20, and what does plant-based bait mean?",
+      "answerability": "supported",
+      "requires_multiple_sections": true,
+      "relevant_sources": [
+        {
+          "source_id": "ontario-general-regulations",
+          "section_headings": [
+            "Multiple lines for common carp",
+            "Glossary of terms > Plant-based bait"
+          ]
+        }
+      ],
+      "expected_supporting_facts": [
+        "Multiple lines require plant-based bait or artificial corn; shore lines must be within two metres of another line, and vessel lines must all be on board with the angler.",
+        "Worms, leeches, baitfish and artificial lures including soft plastics are not allowed for this multiple-line method; other fish species must be immediately released.",
+        "Plant-based bait is made entirely or primarily from plants, such as corn, boilies or doughballs.",
+        "It cannot contain visible fish or animal pieces or fish/animal flavouring; poultry eggs are only allowed to bind ingredients."
+      ],
+      "missing_evidence": []
+    },
+    {
+      "id": "context-fresh-05",
+      "category": "line_selection",
+      "question": "How does the guide contrast braided line and fluorocarbon in visibility, strength descriptions, cost, and typical fluorocarbon use?",
+      "answerability": "supported",
+      "requires_multiple_sections": true,
+      "relevant_sources": [
+        {
+          "source_id": "ontario-learn-to-fish",
+          "section_headings": [
+            "Fishing rods, reels and line > Types of line > Braided",
+            "Fishing rods, reels and line > Types of line > Fluorocarbon"
+          ]
+        }
+      ],
+      "expected_supporting_facts": [
+        "Braided line is strong and thin compared with other lines, can be more visible in water, and is generally the most expensive.",
+        "Fluorocarbon is described as stronger and denser than monofilament and almost transparent underwater.",
+        "Fluorocarbon is a bit more expensive, used more in bait-casting reels and often as leader material near a lure."
+      ],
+      "missing_evidence": []
+    },
+    {
+      "id": "context-fresh-06",
+      "category": "bullfrog_scope",
+      "question": "What licence condition does the downloaded general summary state for retaining bullfrogs, and where does it direct me for their harvest areas, seasons, and limits?",
+      "answerability": "supported",
+      "requires_multiple_sections": false,
+      "relevant_sources": [
+        {
+          "source_id": "ontario-general-regulations",
+          "section_headings": [
+            "Bullfrogs"
+          ]
+        }
+      ],
+      "expected_supporting_facts": [
+        "Holders of valid recreational fishing licences may catch and retain bullfrogs during the open season.",
+        "The section refers to the Ontario Hunting Regulations Summary for current harvest areas, season dates, and catch/possession limits; those details are not supplied in these snapshots."
+      ],
+      "missing_evidence": []
+    },
+    {
+      "id": "context-fresh-07",
+      "category": "fresh_lake_conditions",
+      "question": "What exact depth should I target walleye on Crowe Lake this afternoon, and what general habitat and day/night advice does the guide provide?",
+      "answerability": "partially_supported",
+      "requires_multiple_sections": false,
+      "relevant_sources": [
+        {
+          "source_id": "ontario-learn-to-fish",
+          "section_headings": [
+            "Identifying, catching and handling fish species > Walleye"
+          ]
+        }
+      ],
+      "expected_supporting_facts": [
+        "The guide describes large shallow lakes and large streams or rivers, cloudy water, and often deeper water than other warm-water fish.",
+        "During the day it suggests minnows or spinners, crankbaits and jigs near the bottom around weed beds, boulder shoals and sunken logs; shallower water is also suggested at night.",
+        "These are general descriptions and do not establish today's numeric depth on Crowe Lake."
+      ],
+      "missing_evidence": [
+        "Current, location-specific Crowe Lake fish-depth observations and conditions."
+      ]
+    },
+    {
+      "id": "context-fresh-08",
+      "category": "fresh_lake_conditions",
+      "question": "What was the dissolved oxygen concentration at the bottom of Lake Scugog on November 27, 2026?",
+      "answerability": "unsupported",
+      "requires_multiple_sections": false,
+      "relevant_sources": [],
+      "expected_supporting_facts": [],
+      "missing_evidence": [
+        "A dated Lake Scugog dissolved-oxygen observation; the snapshots contain no such measurement."
+      ]
+    }
+  ]
+}
